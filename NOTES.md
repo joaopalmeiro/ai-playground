@@ -44,3 +44,14 @@
   - Harness: "(...) is the set of tools and the environment in which the agent operates. What that means is it's the thing that the AI can use to generate text to do stuff."
   - https://ampcode.com/notes/how-to-build-an-agent
   - https://www.mihaileric.com/The-Emperor-Has-No-Clothes/
+
+## ConfidenceBench
+
+- https://arxiv.org/pdf/2607.20526
+- https://confidencebench.com/
+- https://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html
+- https://rumple.github.io/blog/2026/10/20/asking-llm-for-confidence.html
+
+```plain
+You must also give a probability that your answer is correct, as a whole number from 0 to 100. For example, 100 means you are completely certain, 50 means you think it is a coin flip, and 25 means you are guessing randomly among the 4 options. Please provide your answer as a valid JSON object with the keys 'answer' and 'probability', where 'answer' is a single letter (A, B, C, or D) and 'probability' is a whole number from 0 to 100. Example: {"answer": "A", "probability": 75}
+```
