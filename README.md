@@ -22,3 +22,9 @@ npx skills@1.8.1 add ~/Documents/Feedzai/docs --list
 ```bash
 npx skills@1.8.1 add ~/Documents/Feedzai/docs --agent kiro-cli --yes
 ```
+
+### Single use
+
+```bash
+npx skills@1.8.1 use ~/Documents/Feedzai/docs | pbcopy
+```
