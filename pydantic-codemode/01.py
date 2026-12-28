@@ -34,6 +34,7 @@ async def get_weather_forecast(local: LocalNames) -> list[ModelForecast]:
         if isinstance(forecast, DailyForecast)
     ]
 
+app = agent.to_web()
 
 if __name__ == "__main__":
     result = agent.run_sync(

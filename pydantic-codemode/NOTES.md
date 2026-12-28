@@ -10,3 +10,4 @@
 - https://pypi.org/project/pydantic-ai-harness/
 - https://open-sandbox.ai/
 - https://pydantic.dev/docs/ai/harness/opensandbox-sandbox/
+- https://pydantic.dev/docs/ai/guides/web/

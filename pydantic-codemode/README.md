@@ -41,6 +41,10 @@ uv run 01.py
 ```
 
 ```bash
+uv run uvicorn 01:app --port 7932
+```
+
+```bash
 uv run mypy
 ```
 
