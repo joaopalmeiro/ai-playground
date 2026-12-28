@@ -33,7 +33,11 @@ uv audit --verbose
 ```
 
 ```bash
-uv run python 01.py
+uv run get_locations.py
+```
+
+```bash
+uv run 01.py
 ```
 
 ```bash

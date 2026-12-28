@@ -2,4 +2,9 @@
 name = "pydantic-codemode"
 version = "0.0.0"
 requires-python = ">=3.11.15"
-dependencies = ["mypy==1.20.1", "ruff==0.15.11"]
+dependencies = [
+    "httpx2==2.18.1",
+    "mypy==1.20.1",
+    "pydantic-ai-harness[codemode]==0.83.0",
+    "ruff==0.15.11",
+]
