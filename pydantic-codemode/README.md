@@ -6,7 +6,7 @@
 
 ## Development
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) (if necessary):
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Ollama](https://ollama.com/) (if necessary):
 
 ```bash
 curl -LsSf https://astral.sh/uv/0.11.6/install.sh | sh
@@ -14,6 +14,18 @@ curl -LsSf https://astral.sh/uv/0.11.6/install.sh | sh
 
 ```bash
 uv python install
+```
+
+```bash
+brew install ollama
+```
+
+```bash
+ollama serve
+```
+
+```bash
+ollama pull lfm3
 ```
 
 ```bash
